@@ -21,9 +21,7 @@ If there is a suspected data breaches or incidents promptly report the time, dat
 - Confidential information should be stored securely and accessed only on a need-to-know basis. When sharing confidential information, use encrypted channels and ensure recipients are authorized to receive it.
 
 ## Data Security Measures
-- All sensitive data should be encrypted both at rest and in transit to prevent unauthorized access or interception. Use industry-standard encryption algorithms and protocols to ensure data security.
-- Implement access controls and user authentication mechanisms to restrict access to sensitive data based on user roles and permissions. Regularly review and update access controls to minimize the risk of unauthorized access.
-- Regularly backup data to ensure its availability and integrity in case of accidental deletion, corruption, or other data loss events. Store backups securely and ensure they are accessible only to authorized personnel.
+All sensitive data should be encrypted both at rest and in transit to prevent unauthorized access or interception. Use industry-standard encryption algorithms and protocols to ensure data security. Access controls and user authentication mechanisms should be used to restrict access to sensitive data based on user roles and permissions. ORCA will regularly review and update access controls to minimize the risk of unauthorized access.
 
 ## Data Privacy Compliance
 - Ensure compliance with relevant data privacy regulations, such as the General Data Protection Regulation (GDPR) or the Family Educational Rights and Privacy Act (FERPA), when handling personal or sensitive data.
