@@ -67,3 +67,19 @@ Repo: [https://github.com/VERSO-UVM/Vermont-Livability-Map](https://github.com/V
 
 The Vermont Livability Map is an open-source tool developed by VERSO-UVM to visualize critical datasets that influence the quality of life across Vermont. This interactive map aims to support policymakers, planners, researchers, and community members in making informed decisions related to zoning, infrastructure, and environmental resilience.
 
+## Abandoned Parcel Map
+Repo: [https://github.com/VERSO-UVM/AbandonedParcelMap](https://github.com/VERSO-UVM/AbandonedParcelMap)
+
+This project aims to create a dynamic, open-source map of underutilized or abandoned properties in Vermont. The map will be accessible to small-scale landlords, investors, developers, government agencies, and housing advocates. The goal is to provide a regularly updated inventory of properties to facilitate better utilization and management.
+
+## Selectboard Strategic Saga
+Repo: [https://github.com/VERSO-UVM/Selectboard-Strategic-Saga](https://github.com/VERSO-UVM/Selectboard-Strategic-Saga)
+
+Players, acting as town selectboard members, explore a stylized version of their town to collect, prioritize, and timeline infrastructure and community development projects. The game simulates real-world planning challenges, including budget constraints and unexpected events.
+
+## Vermont Rural Water Association - Training Database
+Repo: [https://github.com/VERSO-UVM/vrwa-trainingdb](https://github.com/VERSO-UVM/vrwa-trainingdb)
+
+The Vermont Rural Water Association (VRWA) offers 3–12 training classes per month for water and wastewater treatment operators across Vermont. These classes provide continuing education credits required for certification. Currently, over 90% of class registrations are completed via the VRWA website, which uses WordPress with WooCommerce and Event Tickets Plus. However, registrations are manually entered into a Microsoft Access database—an error-prone and time-consuming process that also handles payment tracking, sign-in sheets, attendance, certificates, and regulatory reporting. This project seeks to replace the outdated database with a modern, integrated solution that automates registration syncing, enhances usability, and improves access for both operators and regulatory partners.
+
+
