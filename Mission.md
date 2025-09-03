@@ -15,20 +15,9 @@ At its core, ORCA is guided by the principles of openness, transparency, and soc
 
 ORCA is guided by a set of values that shape how we work, learn, and collaborate. These values ensure that our projects not only produce strong technical outcomes but also embody the principles of openness, inclusivity, and community impact.
 
-**Collaboration**
-We believe the best solutions come from diverse teams working together. ORCA fosters interdisciplinary collaboration among students, faculty, researchers, and community partners.
-
-**Transparency**
-Open communication and clear documentation are at the heart of every ORCA project. We strive to make our processes, decisions, and outcomes visible and accessible to all.
-
-**Impact**
-Our projects are designed to make a difference—whether by supporting local communities, advancing research, or contributing to national and global open-source initiatives.
-
-**Inclusivity**
-ORCA welcomes participants from all academic disciplines and backgrounds. We value diverse perspectives and are committed to creating an environment where everyone can contribute and thrive.
-
-**Sustainability**
-We build projects with the future in mind. By following open standards and best practices, ORCA ensures that tools and data created today can continue to benefit users and communities long after the program cycle ends.
-
-**Learning**
-ORCA is both a professional experience and a learning opportunity. We encourage curiosity, skill development, and mentorship, recognizing that growth comes from both success and experimentation.
+* **Collaboration** - We believe the best solutions come from diverse teams working together. ORCA fosters interdisciplinary collaboration among students, faculty, researchers, and community partners.
+* **Transparency** - Open communication and clear documentation are at the heart of every ORCA project. We strive to make our processes, decisions, and outcomes visible and accessible to all.
+* **Impact** - Our projects are designed to make a difference—whether by supporting local communities, advancing research, or contributing to national and global open-source initiatives.
+* **Inclusivity** - ORCA welcomes participants from all academic disciplines and backgrounds. We value diverse perspectives and are committed to creating an environment where everyone can contribute and thrive.
+* **Sustainability** - We build projects with the future in mind. By following open standards and best practices, ORCA ensures that tools and data created today can continue to benefit users and communities long after the program cycle ends.
+* **Learning** - ORCA is both a professional experience and a learning opportunity. We encourage curiosity, skill development, and mentorship, recognizing that growth comes from both success and experimentation.
