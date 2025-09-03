@@ -90,7 +90,7 @@ If a student is injured on the job, a report of the incident should be immediate
 
 These UVM employment policies provide guidelines regarding rights, responsibilities, and expectations while working at the ORCA. 
 
-**Lived Name and Pronoun Information **
+**Lived Name and Pronoun Information**
 
 The UVM Directory includes fields for indicating your lived name and your pronouns. Lived names (preferred names, names in use) are names that an individual wants to be known by in the University community. Entering your pronouns is strongly encouraged to help create a more inclusive and respectful campus community. To update your information, login to the UVM Directory. A preview box will allow you to see how this information will appear in other systems used on campus such as Microsoft Teams and Blackboard. More information about how to make changes to your lived name and pronouns is available in the Knowledge Base.
 
