@@ -1,62 +1,54 @@
 # Projects
 
-The goal of this document is to describe what makes a good project, the history of projects of the past, how we select a new project for the ORCA program and the onboading process once a project is selected.
+The goal of this document is to describe what makes a good project, the history of projects of the past, how we select a new project for the ORCA program and the onboarding process once a project is selected.
 
-## Project Attributes
+Project Onboarding
+Once a project is selected we need a couple of paragraphs about the project's mission, goals and activities which will be used to build a project page on the VERSO Site.
 
-For a project to be a good fit for the ORCA program there are several core requirements"
-- **Broader Impact** - it must have a impact and an community beyound the project sponsor. There must be a measurable community, or implied community that could potentially carry the project forward.
-- **Sustainability** - There either must be funding attached to the project to support the student's time, or a reason that funding could not be acquired (like it is a subject where there is little funding, or the project sponsor is eligiable to get funding).
-- **Engagement** - The project sponsor must be willing to attend weekly meetings with the team to scope work, engage with individual team members to solve problems and support the team's effort. This is an education experience and it is important the sponors engage with the team.
+Hiring
+The VERSO Director will work with the project sponsor to determine the team makeup and job requirements to build a job description for hiring (see [Recruiting](Recruiting.md) for examples of previous job listings. The VERSO director will need to post these listing two monthes in advance of the start of the project. The VERSO Director will interview candidates and select the best based on aptittude for the technical skills and alignment to the ORCA Culture.
+
+Pre-Kickoff Prep
+The Project Sponsor and the VERSO Director will work together to build a list of tasks and resources the Pod will need to start the semester running.
+
+Project Kickoff
+In the first week of the semester when the pod is going to operate, we will hold a kickoff meeting with the project sponsor, the whole team and the VERSO Director. This will ensure the team has their technical systems up and running, know where to find tasks and resources, and can get started.
+
+Ongoing Meetings
+The Project Sponsor will need to attend Sprint Planning and Sprint Review meetings every two weeks to ensure the team is able to complete the work they are tasked and are meeting the Project Sponsor's goals.
+
+
+Project Attributes
+
+For a project to be a good fit for the ORCA program there are several core requirements
+
+- **Broader Impact** - it must have a impact and an community beyond the project sponsor. There must be a measurable community, or implied community that could potentially carry the project forward.
+- **Sustainability** - There either must be funding attached to the project to support the student's time, or a reason that funding could not be acquired (like it is a subject where there is little funding, or the project sponsor is eligible to get funding).
+- **Engagement** - The project sponsor must be willing to attend weekly meetings with the team to scope work, engage with individual team members to solve problems and support the team's effort. This is an education experience and it is important the sponsors engage with the team.
 
 ## History of Past Projects
 
 ### Interactive Management App (ISM)
 Repo: [https://github.com/VERSO-UVM/interactive-management-app](https://github.com/VERSO-UVM/interactive-management-app)
-UVM Research Partner: John Meluso
-ORCA Pod Dates: Fall 2023 - Sprint 2024 (September 15, 2023 - May 8, 2024)
 
 The Interactive Management App project will design and build an open source tool for conducting Interpretive Structural Modeling (ISM) research with participants. The Interactive Management App will produce a flow diagram that helps a group of people solve a collective problem. The app will take in a list of factors identified by research participants that affect a specific problem. It will then work with participants to figure out the relationships between factors (things that impact their ability to act). An algorithm will then determine which factors should be addressed first, second, and so on in order for the group to meet their goals
 
 ### Vermont Zoning Atlas (VTZA)
-Repo: [https://github.com/thebestyoshibird/VT_Zoning_Atlas](https://github.com/thebestyoshibird/VT_Zoning_Atlas)
-UVM Research Partner: Yoshi Bird
+Repo: [https://github.com/VERSO-UVM/Vermont-Zoning-Atlas](https://github.com/VERSO-UVM/Vermont-Zoning-Atlas)
 
 The Vermont Zoning Atlas is a web-based geospatial interface that visualizes zoning code distributions across all of Vermont. Zoning rules can present barriers to effective city planning, impairing our ability to achieve important policy objectives like community desegregation, climate change resiliency, transportation access, homelessness relief, and affordable housing development. The Vermont Zoning Atlas seeks to democratize researchers’, policymakers’, advocates’, and everyday citizens’ understanding of zoning regulations and enable apples-to-apples cross-jurisdiction comparisons through a methodology developed by our partner, the National Zoning Atlas. 
 
-## Project Selection
+### Wastewater Infrastructure Map (WIM)
+Repo: [https://github.com/VERSO-UVM/Wastewater-Infrastructure-Mapping](https://github.com/VERSO-UVM/Wastewater-Infrastructure-Mapping)
 
-A project Sponsor needs to contact the VERSO Program Director with intersted in using an ORCA team. Initial disucssions will layout the project details, scope of the work and if funding is available (and when). A discission may be made within a month if ORCA can take on a project, it may take longer if funding is still being worked out.
+The Wastewater Infrastructure Map is a collaborative effort led by the Vermont Research Open Source Program Office (VERSO) at the University of Vermont, supported by the Windham Regional Commission, Vermont state agencies, and funded by the Leahy Institute. The goal was to map and analyze wastewater infrastructure across every town in Vermont.
 
-### Project Submission Format
+### Open Resource Library
+Repo: [[Open-Resource-Library](https://github.com/VERSO-UVM/Open-Resource-Library)](https://github.com/VERSO-UVM/Open-Resource-Library)
 
-Submission Form for Potential Sponsored Open Source Research Project
+The Open Resource Library is a student lead web application to learn, explore, and create open source practices. This ongoing project acts as a knowledge base for ORCA teams and the broader community.
 
-#### Project Title: [Title of the Open Source Research Project]
-* Submission Date: [Date of submission]
-* Contact Information: [Name, Email, UVM ID if applicable]
+### City of Burlington Mobile Alert App
+Repo: [https://github.com/VERSO-UVM/BTV-Alerts](https://github.com/VERSO-UVM/BTV-Alerts)
 
-1. __Project Details__ Brief overview of the project, its objectives, methodology and any affiliated repos
-2. __Project Contributors__ List the Principal Investigator (PI) [Name, Affiliation, Contact Information] and Collaborators/Team Members that are activily contributing to the project
-3. __Potential Audience__ Describe the target audience or beneficiaries of the project and explain how the project will benefit them
-4. __Work Estimate__ Give a rough estimate of the amount of work required anda proposed timeline for project completion
-5. __Funding__ Describe the if there already funding to support student work, if there is a pathway to get funding or if there is no funding expected
-6. __Additional Notes__ Add any other information that is relevant to this request, including if there are roadblocks preventing development or anything else that may impact its success
-
-## Project Onboarding
-
-### Project Selected
-Once a project is selected we need a couple of paragraphs about the project's mission, goals and activities which will be used to build a project page on the VERSO Site.
-
-### Hiring
-The VERSO Director will work with the project sponsor to determine the team makeup and job requirements to build a job description for hiring (see [Recruiting](Recruiting.md) for examples of previous job listings. The VERSO director will need to post these listing two monthes in advance of the start of the project. The VERSO Director will interview candidates and select the best based on aptittude for the technical skills and alignment to the ORCA Culture.
-
-### Pre-Kickoff Prep
-The Project Sponsor and the VERSO Director will work together to build a list of tasks and resources the Pod will need to start the semester running.
-
-### Project Kickoff
-In the first week of the semester when the pod is going to operate, we will hold a kickoff meeting with the project sponsor, the whole team and the VERSO Director. This will ensure the team has their technical systems up and running, know where to find tasks and resources, and can get started.
-
-### Ongoing Meetings
-The Project Sponsor will need to attend Sprint Planning and Sprint Review meetings every two weeks to ensure the team is able to complete the work they are tasked and are meeting the Project Sponsor's goals.
-
+The goal of this project is to assist in the creation of an open source city mobile notification platform in conjunction with the City of Burlington for beach closures, parking bans and other activities.
