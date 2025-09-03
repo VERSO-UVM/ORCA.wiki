@@ -1,5 +1,3 @@
-# Emergency Preparedness Plan
-
 We must have an emergency preparedness plan in place to address various scenarios that may impact ORCA's operations or impact ORCA members. Everyone should familiarize themselves with this plan and know their roles and responsibilities. 
 
 Potential emergencies could include:
@@ -21,7 +19,7 @@ If you encounter an emergency situation, follow these steps:
 * TYPE 2 - A major emergency that impacts a sizable portion of ORCA, the campus and/or outside community (Examples: loss of a single repo, hacking of the social media account, potential data breach, active shooter, bomb threat, extended power outage, etc.)
 * TYPE 3 - A one dimensional event that has a limited duration and impact to the campus community (Example: Closing of a building for safety reasons, important but not critical bug in a repo)
 
-## Initiation of a Emergency Status
+## Initiation of an Emergency Status
 Only authorized members, which is the VERSO Director and the Leads, should declare an emergency unless there is an immediate danger to someone's physical safety (ALSO REACH OUT TO CAMPUS SECURITY OR CALL 911 at that time). Anyone else should route emergencies through Leads. Because we are not a company with full-time employees, we will not have an on-call team. This will slow our responsiveness and require reaching out to team members to find who can help.
 
 Remember, we only report it as an emergency if we can verify it is happening, if you cannot verify it please check with others before starting this process.
