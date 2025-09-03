@@ -1,28 +1,21 @@
-# Team Lead Onboarding
-
-Welcome to ORCA as a team lead! We are excited to have you on board and we know that you will be a valuable contributor to our program.
-
-As a team lead, you will be responsible for managing your team of students and ensuring that they are productive and efficient in the development of research. You will also be responsible for communicating with the project stakeholders (the VERSO Director and Project Sponsor) and ensuring that the team's needs are met through cleary writing tasks, managing meetings and coworking time that advance the project and 1:1 with team members for coaching on growth 
-
-This onboarding document will provide you with the information you need to succeed in your role as a team lead. We will cover the important attributes of a leader, what will happen in the first four weeks as well as six activities that will help you adjust to your new role.
+Welcome to ORCA, we are excited to have you onboard!
 
 # Initial Onboarding Tasks
 
 Before getting to the fun stuff, there are a few technical onboarding tasks you will need to complete.
 
-<h3>1. Set up your GitHub profile</h3>
+1. Set up your GitHub profile
 
 * If you haven't already, go ahead and create your own GitHub account with a unique username
         
 * Share your username with your program director so they can officially add you to the VERSO-UVM organization! They will send you a request, and you will need to accept the request on the “Your Organizations” page
 
-<h3>2. Complete an I-9 form</h3>
-
+2. Complete an I-9 form
 * Email UVM Human Resource Services (hrinfo@uvm.edu) to check if you already have an I-9 form on record
 
 * If not, visit the HR office at room 228 in the Waterman Building to fill out a form (this is a super quick process), and make sure to bring an acceptable form of ID! (view them here: https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents)
 
-<h3>3. Set up your PeopleSoft account</h3>
+3. Set up your PeopleSoft account
 
 * Navigate to myUVM > click on the "PeopleSoft" icon located in the top right corner
 
@@ -30,15 +23,6 @@ Before getting to the fun stuff, there are a few technical onboarding tasks you 
 
 * This is where you will go to log your hours as you work (UVM Time Entry > Enter Time)
 
-# Important Attributes of a Leader
-
-Leadership is a choice about how we treat each other. We have tried to put some attributes below but it is just a starting point. We want you to feel empowered to explore what leadership mean to you, and talk to your team and others as you explore this role
-* **It is okay to care:** A leader must care about their team. They listen to and understand the concerns of others and are curious, not judgmental when a member is struggling
-* **We are responsible for the choices we make:** A leader is responsible for their actions and accountable for the team, don’t be afraid of it and learn from your mistakes. This is a learning environment, mistakes are good!
-* **We can only work together if we all know what we need to do:** A leader is able to communicate effectively with their team members, stakeholders, and other members of the organization. This is hard, and requires practice and gathering feedback from the team on how to be better.
-* **Leading from behind:** A leader empowers their team members to achieve their goals. They are able to create a positive and productive work environment where team members are willing to take initiative with challenges and make decisions without fear.
-* **Proactive understanding of problems:** A leader is able to identify and solve problems effectively before they get too big. They are able to think critically and come up with creative solutions that the team can run with and provide feedback in a constructive way.
-* **Decisions are important when they are important:** A leader is able to make decisions by weighing the pros and cons of different options and make the best decision for the team when the team cannot make the choice themselve. Leaders are also willing to say when they are wrong and pivot. 
 
 # Your First Four Weeks
 
