@@ -26,29 +26,44 @@ For a project to be a good fit for the ORCA program there are several core requi
 - **Sustainability** - There either must be funding attached to the project to support the student's time, or a reason that funding could not be acquired (like it is a subject where there is little funding, or the project sponsor is eligible to get funding).
 - **Engagement** - The project sponsor must be willing to attend weekly meetings with the team to scope work, engage with individual team members to solve problems and support the team's effort. This is an education experience and it is important the sponsors engage with the team.
 
-## History of Past Projects
-
-### Interactive Management App (ISM)
+## Interactive Management App (ISM)
 Repo: [https://github.com/VERSO-UVM/interactive-management-app](https://github.com/VERSO-UVM/interactive-management-app)
 
 The Interactive Management App project will design and build an open source tool for conducting Interpretive Structural Modeling (ISM) research with participants. The Interactive Management App will produce a flow diagram that helps a group of people solve a collective problem. The app will take in a list of factors identified by research participants that affect a specific problem. It will then work with participants to figure out the relationships between factors (things that impact their ability to act). An algorithm will then determine which factors should be addressed first, second, and so on in order for the group to meet their goals
 
-### Vermont Zoning Atlas (VTZA)
+## Vermont Zoning Atlas (VTZA)
 Repo: [https://github.com/VERSO-UVM/Vermont-Zoning-Atlas](https://github.com/VERSO-UVM/Vermont-Zoning-Atlas)
 
 The Vermont Zoning Atlas is a web-based geospatial interface that visualizes zoning code distributions across all of Vermont. Zoning rules can present barriers to effective city planning, impairing our ability to achieve important policy objectives like community desegregation, climate change resiliency, transportation access, homelessness relief, and affordable housing development. The Vermont Zoning Atlas seeks to democratize researchers’, policymakers’, advocates’, and everyday citizens’ understanding of zoning regulations and enable apples-to-apples cross-jurisdiction comparisons through a methodology developed by our partner, the National Zoning Atlas. 
 
-### Wastewater Infrastructure Map (WIM)
+## Wastewater Infrastructure Map (WIM)
 Repo: [https://github.com/VERSO-UVM/Wastewater-Infrastructure-Mapping](https://github.com/VERSO-UVM/Wastewater-Infrastructure-Mapping)
 
 The Wastewater Infrastructure Map is a collaborative effort led by the Vermont Research Open Source Program Office (VERSO) at the University of Vermont, supported by the Windham Regional Commission, Vermont state agencies, and funded by the Leahy Institute. The goal was to map and analyze wastewater infrastructure across every town in Vermont.
 
-### Open Resource Library
+## Open Resource Library
 Repo: [[Open-Resource-Library](https://github.com/VERSO-UVM/Open-Resource-Library)](https://github.com/VERSO-UVM/Open-Resource-Library)
 
 The Open Resource Library is a student lead web application to learn, explore, and create open source practices. This ongoing project acts as a knowledge base for ORCA teams and the broader community.
 
-### City of Burlington Mobile Alert App
+## City of Burlington Mobile Alert App
 Repo: [https://github.com/VERSO-UVM/BTV-Alerts](https://github.com/VERSO-UVM/BTV-Alerts)
 
 The goal of this project is to assist in the creation of an open source city mobile notification platform in conjunction with the City of Burlington for beach closures, parking bans and other activities.
+
+## Vermont Rural Water Association Mutual Aid Map
+Repo: [https://github.com/[VERSO-UVM/VRWA-Mutual-Aid-Map](https://github.com/VERSO-UVM/VRWA-Mutual-Aid-Map)
+
+The Vermont Rural Water Association (VRWA) Mutual Aid Map is a simple mapping tool designed to support rural water systems during emergencies. The map helps identify and locate critical mutual aid resources such as portable water pumps, mobile treatment systems, backup generators and other deployable assets.
+
+## Threadbare
+Repo: [https://github.com/VERSO-UVM/threadbare](https://github.com/VERSO-UVM/threadbare)
+
+A story-driven, collaborative game where players don’t just explore a world—they co-create it. In Threadbare, players rebuild a world unraveling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from their own lives.
+
+## Vermont Livability Map
+Repo: [https://github.com/VERSO-UVM/Vermont-Livability-Map](https://github.com/VERSO-UVM/Vermont-Livability-Map)
+[Vermont Livability Map Page](https://verso-uvm.github.io/Vermont-Livability-Map/)
+
+The Vermont Livability Map is an open-source tool developed by VERSO-UVM to visualize critical datasets that influence the quality of life across Vermont. This interactive map aims to support policymakers, planners, researchers, and community members in making informed decisions related to zoning, infrastructure, and environmental resilience.
+
