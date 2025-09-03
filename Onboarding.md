@@ -4,7 +4,7 @@ Welcome to ORCA, we are excited to have you onboard!
 
 Before getting to the fun stuff, there are a few technical onboarding tasks you will need to complete.
 
-1.Set up your GitHub profile
+1. Set up your GitHub profile
  * If you haven't already, go ahead and create your own GitHub account with a unique username
  * Share your username with your program director so they can officially add you to the VERSO-UVM organization! They will send you a request, and you will need to accept the request on the “Your Organizations” page
 2. Complete an I-9 form
