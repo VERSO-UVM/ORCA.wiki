@@ -1,6 +1,4 @@
-# Employee Handbook
-
-This document is to serve as the first place to look for questions about your role here. If a question is not answered, or something is incorrect, please submit a pull request to correct it!
+This wiki is to serve as the first place to look for questions about your role here. If a question is not answered, or something is incorrect, please submit a pull request to correct it!
 
 We are thrilled to introduce you to our Employee Handbook, a comprehensive guide designed to provide you with all the information you need to thrive within our organization. As a member of our team, you play a crucial role in our collective success, and this handbook serves as a valuable resource to help you navigate your journey with us.
 
