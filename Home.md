@@ -126,7 +126,7 @@ UVM receives federal grants and is therefore required to comply with the Alcohol
 
 Any student employee who is at the workplace under the influence of alcohol or illegal drugs, or who possesses or consumes alcohol or illegal drugs on the job or in the workplace, is subject to university disciplinary action, up to and including dismissal from the University. The illegal manufacture, distribution, or sale of illegal substances on the premises is strictly prohibited and will constitute an offense warranting dismissal. Any illegal substance found shall be turned over to an appropriate law enforcement agency. 
 
-**FERPA Rights Disclosure **
+**FERPA Rights Disclosure**
 
 The purpose of UVM’s FERPA Rights Disclosure is to communicate the rights of students regarding access to, and privacy of their student educational records as provided for in the Family Educational Rights and Privacy Act (FERPA) of 1974. 
 
