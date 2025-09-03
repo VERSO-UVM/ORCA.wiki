@@ -1,5 +1,3 @@
-# Roles
-
 Roles are responsive to project needs, and students may change or switch roles during their time in ORCA. There are several standard roles that will remain over times. 
 
 ## Team Lead
