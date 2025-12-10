@@ -1,6 +1,6 @@
 Roles are responsive to project needs, and students may change or switch roles during their time in ORCA. There are several standard roles that will remain over times. 
 
-The Vermont Research Open Source Program Office (VERSO) https://verso.w3.uvm.edu/ supports open source software, open data and open science at UVM. The Open Research Community Accelerator (ORCA) student internship program brings together teams of students to solve real problems with stakeholder at UVM and in the broader community.  Explore the ORCA program details here: https://github.com/VERSO-UVM/ORCA/wiki
+The Vermont Research Open Source Program Office (VERSO) https://verso.w3.uvm.edu/ supports open source software, open data and open science at UVM. The Open Research Community Accelerator (ORCA) student internship program brings together teams of students to solve real problems with stakeholder at UVM and in the broader community. Students work together in person and remotely as needed. Explore the ORCA program details here: https://github.com/VERSO-UVM/ORCA/wiki
 
 ## Team Lead
 
