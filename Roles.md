@@ -1,5 +1,7 @@
 Roles are responsive to project needs, and students may change or switch roles during their time in ORCA. There are several standard roles that will remain over times. 
 
+The Vermont Research Open Source Program Office (VERSO) https://verso.w3.uvm.edu/ supports open source software, open data and open science at UVM. The Open Research Community Accelerator (ORCA) student internship program brings together teams of students to solve real problems with stakeholder at UVM and in the broader community.  Explore the ORCA program details here: https://github.com/VERSO-UVM/ORCA/wiki
+
 ## Team Lead
 
 The ORCA Team Lead intern will contribute to the design, development, and maintenance of open-source software projects that support research, community impact, and innovation. As a Team Lead, this role also carries responsibility for guiding a small team of interns, coordinating with project sponsors, and ensuring the successful execution of open-source development projects. The Team Lead serves as both a mentor and a collaborator, bridging technical expertise with community engagement.
