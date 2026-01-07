@@ -8,7 +8,7 @@ Before getting to the fun stuff, there are a few technical onboarding tasks you 
  * If you haven't already, go ahead and create your own GitHub account with a unique username
  * Share your username with your program director so they can officially add you to the VERSO-UVM organization! They will send you a request, and you will need to accept the request on the “Your Organizations” page
 2. Complete an I-9 form
- * Email UVM Human Resource Services (hrinfo@uvm.edu) to check if you already have an I-9 form on record
+ * [Complete the I-9 process ](https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents)promptly helps avoid delays and ensures compliance with federal regulations or email UVM Human Resource Services (hrinfo@uvm.edu) to check if you already have an I-9 form on record
  * If not, visit the HR office at room 228 in the Waterman Building to fill out a form (this is a super quick process), and make sure to bring an acceptable form of ID! (view them here: https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents)
 3. Set up your PeopleSoft account
  * Navigate to myUVM > click on the "PeopleSoft" icon located in the top right corner
